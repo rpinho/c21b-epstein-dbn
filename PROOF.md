@@ -152,3 +152,7 @@ Both independent verifiers run under `python3 -O` (zero `assert`-based verificat
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | `verify_c21b_arb.py` | `python-flint` Arb/Acb (300 dps) | `0.11s` | $1.173 \times 10^{-243}$ | $4.837 \times 10^{-88}$ | $4.804 \times 10^{-8}$ | **2,013.7×** | **8/8 REJECT** |
 | `verify_c21b_mpmath.py` | `mpmath.iv` (260 dps) | `2.13s` | $1.173 \times 10^{-243}$ | $4.837 \times 10^{-88}$ | $4.804 \times 10^{-8}$ | **2,013.7×** | **8/8 REJECT** |
+
+## Original reference
+
+- D. J. Raymond, *An exact positive de Bruijn–Newman constant for an Epstein zeta function* (2026). [DOI: 10.5281/zenodo.24741562](https://doi.org/10.5281/zenodo.24741562). Original two-sided enclosure in the heat normalisation used here.

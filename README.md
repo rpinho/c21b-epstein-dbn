@@ -16,3 +16,7 @@ $$C_{21b} > \frac{30527071302430734025933741421668949936919662459971549503767384
 uv run --with python-flint python3 -O verify_c21b_arb.py
 uv run --with mpmath python3 -O verify_c21b_mpmath.py
 ```
+
+## Original reference
+
+- D. J. Raymond, *An exact positive de Bruijn–Newman constant for an Epstein zeta function* (2026). [DOI: 10.5281/zenodo.24741562](https://doi.org/10.5281/zenodo.24741562). Original two-sided enclosure in the heat normalisation used here.
